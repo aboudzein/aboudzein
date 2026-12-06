@@ -1,4 +1,4 @@
-### Abdelrahman Zeineddin
+### Abdelrahman Zeineddin ( Zein ) 
 
 Systems architect and independent researcher building agent memory architectures, belief-revision engines, and local-first AI runtimes in Rust.
 
